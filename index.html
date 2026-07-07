@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IT_ACADEMY - Aprenda TI do zero ao avançado</title>
+  <meta name="description" content="Cursos de tecnologia baseados em projetos reais. Aprenda as habilidades mais demandadas do mercado.">
+
+  <!-- Fontes do Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Swiper (carrossel do banner) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+  <!-- Menu superior -->
+  <header class="cabecalho">
+    <nav class="menu">
+      <a href="index.html" class="logo">
+        <span class="logo-icone">&lt;/&gt;</span>
+        <span class="logo-nome">IT_ACADEMY</span>
+      </a>
+
+      <div class="links-menu">
+        <a href="index.html" class="ativo">Home</a>
+        <a href="cursos.html">Cursos</a>
+        <a href="detalhes.html">Detalhes</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="matricula.html">Matrícula</a>
+        <a href="perfil.html">Perfil</a>
+      </div>
+
+      <div class="acoes-menu">
+        <a href="login.html" class="botao-login">Entrar</a>
+        <a href="checkout.html" class="botao-icone" aria-label="Carrinho">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"></path></svg>
+          <span class="contador-carrinho">3</span>
+        </a>
+        <button type="button" class="botao-icone" id="btn-menu" aria-label="Abrir menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Menu que abre no celular -->
+    <div class="menu-mobile" id="menu-mobile">
+      <a href="index.html">Home <span class="bolinha"></span></a>
+      <a href="cursos.html">Cursos</a>
+      <a href="detalhes.html">Detalhes</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="matricula.html">Matrícula</a>
+      <a href="perfil.html">Perfil</a>
+      <a href="checkout.html">Checkout</a>
+      <a href="login.html" class="botao-entrar">Entrar / Cadastrar</a>
+    </div>
+  </header>
+
+  <!-- Banner com carrossel -->
+  <section class="banner">
+    <div>
+      <div class="swiper carrossel">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide slide">
+            <img src="assets/hero-classroom.png" alt="Sala de aula de tecnologia" class="slide-fundo">
+            <div class="slide-sombra"></div>
+            <div class="slide-conteudo">
+              <span class="slide-etiqueta">TURMAS 2026 ABERTAS</span>
+              <h1>Aprenda TI do zero ao avançado</h1>
+              <p>Domine as habilidades mais demandadas pelo mercado com cursos práticos baseados em projetos reais.</p>
+              <div class="slide-botoes">
+                <a href="cursos.html" class="botao botao-azul">Ver cursos →</a>
+                <a href="sobre.html" class="botao botao-transparente">Sobre nós</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide slide slide-azul">
+            <div class="slide-conteudo">
+              <span class="slide-etiqueta clara">DESTAQUE</span>
+              <h2>Bootcamp Full-Stack Moderno</h2>
+              <p>React, Node.js e bancos de dados em 48h de conteúdo prático. Saia construindo aplicações completas.</p>
+              <div class="slide-botoes">
+                <a href="detalhes.html" class="botao botao-branco">Ver detalhes</a>
+                <span class="slide-preco">R$ 299,00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper-slide slide slide-escuro">
+            <div class="slide-conteudo">
+              <span class="slide-etiqueta">MATRÍCULAS</span>
+              <h2>Comece sua carreira em tech hoje</h2>
+              <p>Escolha sua turma, reserve sua vaga e pague em até 12x. Certificado reconhecido pelo mercado.</p>
+              <div class="slide-botoes">
+                <a href="matricula.html" class="botao botao-azul">Fazer matrícula</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categorias (preenchidas pelo JavaScript) -->
+  <section class="categorias">
+    <div class="lista-categorias" id="lista-categorias"></div>
+  </section>
+
+  <!-- Números da plataforma -->
+  <section class="secao-numeros">
+    <div class="numeros aparecer">
+      <div>
+        <div class="valor" data-valor="52" data-sufixo="+">0</div>
+        <div class="legenda">Cursos disponíveis</div>
+      </div>
+      <div>
+        <div class="valor" data-valor="12" data-sufixo="k">0</div>
+        <div class="legenda">Alunos ativos</div>
+      </div>
+      <div>
+        <div class="valor" data-valor="4.8" data-decimais="1">0</div>
+        <div class="legenda">Nota média</div>
+      </div>
+      <div>
+        <div class="valor" data-valor="98" data-sufixo="%">0</div>
+        <div class="legenda">Satisfação</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cursos em destaque (preenchidos pelo JavaScript) -->
+  <section class="secao-destaques">
+    <div>
+      <div class="linha-titulo">
+        <div>
+          <h2 class="titulo-secao">Cursos em destaque</h2>
+          <p class="subtitulo">Os mais procurados da plataforma esta semana.</p>
+        </div>
+        <a href="cursos.html" class="ver-todos">Ver todos →</a>
+      </div>
+      <div class="grade-cursos" id="cursos-destaque"></div>
+    </div>
+  </section>
+
+  <!-- Por que estudar aqui -->
+  <section class="secao-motivos">
+    <div>
+      <h2 class="titulo-secao aparecer">Por que estudar na IT_ACADEMY</h2>
+      <div class="lista-motivos" id="lista-motivos"></div>
+    </div>
+  </section>
+
+  <!-- Chamada final -->
+  <section class="secao-final">
+    <div class="chamada-final aparecer">
+      <h2>Pronto para dar o próximo passo?</h2>
+      <p>Reserve sua vaga na próxima turma e comece a construir seu portfólio em tecnologia.</p>
+      <a href="matricula.html" class="botao botao-branco">Fazer matrícula agora</a>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <div class="rodape-sobre">
+        <div class="logo">
+          <span class="logo-icone">&lt;/&gt;</span>
+          <span class="logo-nome">IT_ACADEMY</span>
+        </div>
+        <p>Educação em tecnologia baseada em projetos reais. Aprenda as habilidades mais demandadas do mercado.</p>
+      </div>
+      <div class="rodape-colunas">
+        <div>
+          <h4>Plataforma</h4>
+          <div class="rodape-links">
+            <a href="index.html">Home</a>
+            <a href="cursos.html">Cursos</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="matricula.html">Matrícula</a>
+          </div>
+        </div>
+        <div>
+          <h4>Conta</h4>
+          <div class="rodape-links">
+            <a href="login.html">Entrar</a>
+            <a href="perfil.html">Perfil</a>
+            <a href="checkout.html">Checkout</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="rodape-base">
+      <span>© 2026 IT_ACADEMY. Projeto acadêmico.</span>
+      <div class="rodape-legal">
+        <a href="sobre.html">Privacidade</a>
+        <a href="sobre.html">Termos</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/dados.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,275 @@
+/* ============================================
+   Página inicial
+   ============================================ */
+
+/* bolinhas do carrossel */
+.swiper-pagination-bullet { background: #fff; opacity: 0.5; }
+.swiper-pagination-bullet-active { opacity: 1; background: #fff; }
+
+/* ---------- Banner / carrossel ---------- */
+
+.banner {
+  padding: 14px 16px 0;
+}
+.banner > div {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+.carrossel {
+  border-radius: 18px;
+  overflow: hidden;
+  --swiper-pagination-color: #fff;
+  --swiper-theme-color: #fff;
+  box-shadow: 0 18px 40px -22px rgba(22, 28, 39, 0.5);
+}
+
+.slide {
+  position: relative;
+  height: clamp(360px, 52vw, 460px);
+}
+.slide-azul { background: linear-gradient(120deg, #1e3a8a 0%, #2563EB 100%); }
+.slide-escuro { background: linear-gradient(120deg, #161C27 0%, #2d3748 100%); }
+
+.slide-fundo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.slide-sombra {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, rgba(15, 20, 30, 0.92) 0%, rgba(15, 20, 30, 0.72) 45%, rgba(15, 20, 30, 0.25) 100%);
+}
+.slide-conteudo {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(22px, 5vw, 56px);
+  max-width: 640px;
+}
+.slide-etiqueta {
+  align-self: flex-start;
+  background: rgba(37, 99, 235, 0.9);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: 6px 12px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+.slide-etiqueta.clara {
+  background: rgba(255, 255, 255, 0.18);
+}
+.slide-conteudo h1,
+.slide-conteudo h2 {
+  font-size: clamp(26px, 5.2vw, 46px);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: #fff;
+  margin-bottom: 14px;
+}
+.slide-conteudo p {
+  font-size: clamp(15px, 2.4vw, 18px);
+  line-height: 1.55;
+  color: #dfe3ec;
+  margin-bottom: 26px;
+  max-width: 480px;
+}
+.slide-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.slide-preco {
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* ---------- Categorias ---------- */
+
+.categorias {
+  padding: 24px 16px 4px;
+}
+.lista-categorias {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+.lista-categorias a {
+  flex: 0 0 auto;
+  font-size: 14px;
+  font-weight: 500;
+  color: #3A4254;
+  padding: 9px 18px;
+  border: 1px solid #E0E3EE;
+  border-radius: 999px;
+  background: #fff;
+  white-space: nowrap;
+}
+
+/* ---------- Números ---------- */
+
+.secao-numeros {
+  padding: 26px 16px;
+}
+.numeros {
+  max-width: 1180px;
+  margin: 0 auto;
+  background: var(--escuro);
+  border-radius: 18px;
+  padding: 26px 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+.numeros > div {
+  text-align: center;
+}
+.numeros .valor {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  color: #fff;
+}
+.numeros .legenda {
+  font-size: 13px;
+  color: #9aa0ad;
+  margin-top: 4px;
+}
+
+/* ---------- Cursos em destaque ---------- */
+
+.secao-destaques {
+  padding: 14px 16px 10px;
+}
+.secao-destaques > div {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+.linha-titulo {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.subtitulo {
+  margin-top: 6px;
+  color: var(--cinza);
+  font-size: 15px;
+}
+.ver-todos {
+  flex: 0 0 auto;
+  color: var(--azul);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* ---------- Por que estudar ---------- */
+
+.secao-motivos {
+  padding: 32px 16px 10px;
+}
+.secao-motivos > div {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+.secao-motivos h2 {
+  text-align: center;
+  margin-bottom: 22px;
+}
+.lista-motivos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+.motivo {
+  background: #fff;
+  border: 1px solid var(--borda);
+  border-radius: 16px;
+  padding: 22px;
+}
+.motivo .icone {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: #EEF2FF;
+  color: var(--azul);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+  font-size: 22px;
+}
+.motivo h3 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.motivo p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--cinza);
+}
+
+/* ---------- Chamada final ---------- */
+
+.secao-final {
+  padding: 38px 16px 48px;
+}
+.chamada-final {
+  max-width: 1180px;
+  margin: 0 auto;
+  background: linear-gradient(120deg, #2563EB, #1e3a8a);
+  border-radius: 20px;
+  padding: clamp(28px, 5vw, 52px);
+  text-align: center;
+  color: #fff;
+}
+.chamada-final h2 {
+  font-size: clamp(24px, 4vw, 34px);
+  letter-spacing: -0.01em;
+  margin-bottom: 12px;
+}
+.chamada-final p {
+  margin: 0 auto 26px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #e6ecff;
+  max-width: 520px;
+}
+.chamada-final .botao {
+  padding: 15px 32px;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+/* ---------- Telas maiores ---------- */
+
+@media (min-width: 560px) {
+  .categorias, .secao-numeros, .secao-destaques,
+  .secao-motivos, .secao-final {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .numeros {
+    grid-template-columns: repeat(4, 1fr);
+    padding: 30px 24px;
+  }
+  .numeros .valor { font-size: 34px; }
+  .lista-motivos { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 820px) {
+  .lista-motivos { grid-template-columns: repeat(3, 1fr); }
+}

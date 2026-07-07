@@ -1,0 +1,185 @@
+/* ============================================
+   Página de login / cadastro
+   ============================================ */
+
+.area-login {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+  background: radial-gradient(circle at 50% 0%, #eef1fb, #F9F9FF 60%);
+}
+
+/* a página usa flex pra manter o rodapé embaixo */
+body.pagina-login {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.card-login {
+  width: 100%;
+  max-width: 440px;
+  background: #fff;
+  border: 1px solid var(--borda);
+  border-radius: 18px;
+  padding: clamp(24px, 5vw, 36px);
+  box-shadow: 0 20px 50px -30px rgba(22, 28, 39, 0.4);
+}
+
+.topo-card {
+  text-align: center;
+  margin-bottom: 24px;
+}
+.topo-card .logo-icone {
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  margin: 0 auto 12px;
+}
+.topo-card h1 {
+  font-size: 24px;
+  letter-spacing: -0.01em;
+}
+.topo-card p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--cinza);
+}
+
+/* botões que alternam entre entrar e cadastrar */
+.abas-login {
+  display: flex;
+  background: #F1F3F9;
+  border-radius: 11px;
+  padding: 4px;
+  margin-bottom: 24px;
+}
+.aba-login {
+  flex: 1;
+  border: none;
+  font-size: 14.5px;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--cinza);
+}
+.aba-login.ativo {
+  background: #fff;
+  color: var(--escuro);
+  box-shadow: 0 1px 3px rgba(22, 28, 39, 0.12);
+}
+
+/* ---------- Formulário ---------- */
+
+.form-login {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* o campo de nome só aparece no modo cadastro */
+.campo-nome { display: none; }
+.form-login.modo-cadastro .campo-nome { display: block; }
+.form-login.modo-cadastro .esqueci { display: none; }
+
+.linha-senha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 7px;
+}
+.linha-senha label {
+  margin-bottom: 0;
+}
+.esqueci {
+  font-size: 12.5px;
+  color: var(--azul);
+  font-weight: 500;
+}
+
+/* campo de senha com o botão do olhinho */
+.campo-senha {
+  position: relative;
+}
+.campo-senha .campo {
+  padding-right: 44px;
+}
+.botao-olho {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: none;
+  color: var(--cinza-claro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.botao-enviar {
+  background: var(--escuro);
+  color: #fff;
+  border: none;
+  font-weight: 600;
+  font-size: 15.5px;
+  padding: 14px;
+  border-radius: 11px;
+}
+
+.mensagem-sucesso {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--verde);
+  font-weight: 500;
+}
+.mensagem-sucesso:empty { display: none; }
+
+/* ---------- "ou acesse com" ---------- */
+
+.divisor {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 22px 0;
+}
+.divisor .linha {
+  flex: 1;
+  height: 1px;
+  background: #E6E9F1;
+}
+.divisor .texto {
+  font-size: 12.5px;
+  color: var(--cinza-claro);
+}
+
+.botoes-sociais {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.botao-social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid var(--borda-campo);
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.circulo {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--azul);
+  display: inline-block;
+}

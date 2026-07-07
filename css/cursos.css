@@ -1,0 +1,120 @@
+/* ============================================
+   Página de cursos (catálogo)
+   ============================================ */
+
+/* ---------- Topo escuro com busca ---------- */
+
+.topo-catalogo {
+  padding: 40px 16px 36px;
+}
+.topo-catalogo > div {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+.topo-catalogo h1 {
+  font-size: clamp(28px, 4.6vw, 40px);
+  letter-spacing: -0.02em;
+  margin: 8px 0 10px;
+}
+.topo-catalogo p {
+  margin-bottom: 24px;
+  font-size: 16px;
+  color: #aab0bd;
+  max-width: 520px;
+}
+
+.busca {
+  position: relative;
+  max-width: 520px;
+}
+.busca .icone-busca {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--cinza-claro);
+}
+.busca input {
+  width: 100%;
+  padding: 15px 16px 15px 44px;
+  border: 1px solid #2e3850;
+  border-radius: 12px;
+  background: #1f2839;
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+}
+.busca input::placeholder {
+  color: #6b7689;
+}
+
+/* ---------- Filtros de categoria ---------- */
+
+.filtros {
+  padding: 20px 16px 8px;
+}
+.lista-filtros {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+.filtro {
+  flex: 0 0 auto;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1px solid #E0E3EE;
+  background: #fff;
+  color: #3A4254;
+  white-space: nowrap;
+}
+.filtro.ativo {
+  background: var(--escuro);
+  color: #fff;
+  border-color: var(--escuro);
+}
+
+/* ---------- Resultados ---------- */
+
+.resultados {
+  padding: 14px 16px 48px;
+}
+.resultados > div {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+.contagem {
+  margin-bottom: 18px;
+  font-size: 14px;
+  color: var(--cinza);
+}
+
+.sem-resultados {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--cinza);
+}
+.sem-resultados .icone {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+.sem-resultados p {
+  font-size: 16px;
+  font-weight: 500;
+}
+.sem-resultados p + p {
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* telas maiores */
+@media (min-width: 560px) {
+  .topo-catalogo { padding: 46px 20px 40px; }
+  .filtros { padding-left: 20px; padding-right: 20px; }
+  .resultados { padding: 14px 20px 56px; }
+}
